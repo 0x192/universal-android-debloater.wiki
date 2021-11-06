@@ -1,4 +1,18 @@
-### How is it possible to delete a system package without root permission ?
+### Why the hell can't I launch this app?
+
+There a bug in the Github Action I use ([upload-artifact](https://github.com/actions/upload-artifact/issues/38)) for automating the upload of all UAD releases that makes GNU/Linux and MacOS binaries to loose their executable permission.
+
+There is no problem for the windows release. You can just double-clicking on it.
+
+On MacOS you have to right click on the app and choose "Open" instead of double clicking on it.
+
+On Linux you have to add the executable permission:
+
+```bash
+chmod +x uad_gui-linux
+``` 
+
+### How is it possible to delete a system package without root permission?
 
 It's actually not possible.
 
