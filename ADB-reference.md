@@ -18,7 +18,7 @@
   
   -----
   ## Some notes
-  - `pm disable-user` is supported since Android 4.0 (SDK API 14)
+  - `pm disable-user` is supported since Android 4.0 (SDK API 14) but root privileges is needed for Android before Android 5.0.
   - I was surprised to see that the multi-user system was already a thing since Android 4.2 (SDK API 17). This means we can use  `pm disable-user [--user USER_ID]`
  - `pm block/unblock [--user USER_ID]` only exist on Android 4.4 (SDK API 19-20)
  - `pm hide/unhide [--user USER_ID]` has been introduced in Android 5.0 (SDK API 21) and is a replacement of `pm block/unblock`
@@ -26,7 +26,7 @@
 ## pm block (Android 4.4 only) [SDK API 19-20]
 > Puts the package in a blocked state, which is almost like an uninstalled state making the package unavailable, but it doesn't remove the data or the actual package file.
 
-The adb command calls the runSetBlockedSetting(boolean state)` private method ` ([ref](https://github.com/aosp-mirror/platform_frameworks_base/blob/android-4.4.4_r2.0.1/cmds/pm/src/com/android/commands/pm/Pm.java#L151)) which then calls the `setApplicationBlockedSettingAsUser(...)` method of the package manager ([ref](https://github.com/aosp-mirror/platform_frameworks_base/blob/android-4.4.4_r2.0.1/core/java/android/content/pm/PackageManager.java#L3159))
+The adb command calls the `runSetBlockedSetting(boolean state)` private method ([ref](https://github.com/aosp-mirror/platform_frameworks_base/blob/android-4.4.4_r2.0.1/cmds/pm/src/com/android/commands/pm/Pm.java#L151)) which then calls the `setApplicationBlockedSettingAsUser(...)` method of the package manager ([ref](https://github.com/aosp-mirror/platform_frameworks_base/blob/android-4.4.4_r2.0.1/core/java/android/content/pm/PackageManager.java#L3159))
 
 
 ## pm hide (Android 5+) [SDK API 21]
