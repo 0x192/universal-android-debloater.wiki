@@ -4,7 +4,7 @@ There a bug in the Github Action I use ([upload-artifact](https://github.com/act
 
 There is no problem for the windows release. You can just double-clicking on it.
 
-On MacOS you have to right click on the app and choose "Open" instead of double clicking on it.
+On MacOS you have to right click on the app and choose "Open" instead of double clicking on it. If this still doesn't work, open a terminal and add the executable permission like explained below.
 
 On Linux you have to add the executable permission:
 
