@@ -19,10 +19,10 @@
   
   -----
   ## Some notes
-  - `pm disable-user` is supported since Android 4.0 (SDK API 14) but root privileges is needed before Android 5.0.
+  - `pm disable-user` is supported since Android 4.0 (SDK API 14) but root privileges is needed before Android 6.0.
   - I was surprised to see that the multi-user system was already a thing since Android 4.2 (SDK API 17). This means we can use  `pm disable-user [--user USER_ID]` (but with root).
  - `pm block/unblock [--user USER_ID]` only exists on Android 4.4 (SDK API 19-20)
- - `pm hide/unhide [--user USER_ID]` has been introduced in Android 5.0 (SDK API 21) and is a replacement of `pm block/unblock`
+ - `pm hide/unhide [--user USER_ID]` has been introduced in Android 5.0 (SDK API 20/21) and is a replacement of `pm block/unblock`. Needs root since Android 6.0
 
 ## pm block (Android 4.4 only) [SDK API 19-20]
 > Puts the package in a blocked state, which is almost like an uninstalled state making the package unavailable, but it doesn't remove the data or the actual package file.
