@@ -31,7 +31,39 @@ Without the right to mount */SYSTEM* as read-write, it is thus impossible to del
 The good thing is you can prevent any package to be loaded in memory. That's the trick. Even after a reboot, these process will not be waken up.
 This software clears all the system bloat in /DATA and freezes these packages by *uninstalling* them for all the users. That means for the current user (0) and for any other user's profile.
 
-This software also fully uninstall bloat apps that are NOT system app. It can fully uninstall them because they are only stored in /DATA.
+***
+### Why is the *disable mode setting* not available for my device?
+**[Only for v0.4 -- Unreleased]**
+
+Before Android 6.x (Marshmallow), `pm disable <package>` or `pm disable-user --user <user> <package>` can't be used without root permission. 
+***
+
+### What are the ADB commands used by UAD?
+**[Only for v0.4 -- Unreleased]**
+
+#### Android 6+
+Uninstall: `pm uninstall --user <user> <package>`
+
+Restore: `cmd package install-existing --user <user> <package>`
+
+Disable: `pm disable-user --user <user> <package>` + `pm am force-stop --user <user> <package>` + `pm clear --user <user> <package>`
+
+Enable: `pm enable <package>`
+
+#### Android 5.x (Lollipop)
+Uninstall: `pm hide <package>`
+
+Restore: `pm unhide <package>`
+
+#### Android 4.4 (KitKat)
+Uninstall: `pm block <package>`
+
+Restore: `pm unblock <package>`
+
+#### Older
+Uninstall: `pm uninstall <package>`
+
+This will needs root. You can't really do anything without root on those really old devices.
 
 ***
 ### Is this software safe ? 
