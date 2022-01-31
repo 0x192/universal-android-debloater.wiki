@@ -33,13 +33,11 @@ This software clears all the system bloat in /DATA and freezes these packages by
 
 ***
 ### Why is the *disable mode setting* not available for my device?
-**[Only for v0.4 -- Unreleased]**
 
 Before Android 6.x (Marshmallow), `pm disable <package>` or `pm disable-user --user <user> <package>` can't be used without root permission. 
 ***
 
 ### What are the ADB commands used by UAD?
-**[Only for v0.4 -- Unreleased]**
 
 #### Android 6+
 Uninstall: `pm uninstall --user <user> <package>`
