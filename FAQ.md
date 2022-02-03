@@ -1,12 +1,10 @@
-### Why the hell can't I launch this app?
+### Why the hell can't I launch this app on MacOS?
 
-There a bug in the Github Action I use ([upload-artifact](https://github.com/actions/upload-artifact/issues/38)) for automating the upload of all UAD releases that makes GNU/Linux and MacOS binaries to loose their executable permission.
+There is a bug in the Github Action I use ([upload-artifact](https://github.com/actions/upload-artifact/issues/38)) for automating the upload of all UAD releases that makes Linux and MacOS binaries to loose their executable permission. Putting them in a tarball (compressed `.tar.gz` archive) fix the issue and that's what I did for the Linux release.
 
-There is no problem for the windows release. You can just double-clicking on it.
+There is no problem for the windows and Linux release. You can just double-clicking on it.
 
 On MacOS you have to right click on the app and choose "Open" instead of double clicking on it. If this still doesn't work, open a terminal and add the executable permission like explained below.
-
-On Linux you have to add the executable permission:
 
 ```bash
 chmod +x uad_gui-linux
