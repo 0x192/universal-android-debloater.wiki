@@ -7,8 +7,20 @@ There is no problem for the windows and Linux release. You can just double-click
 On MacOS you have to right click on the app and choose "Open" instead of double clicking on it. If this still doesn't work, open a terminal and add the executable permission like explained below.
 
 ```bash
-chmod +x uad_gui-linux
-``` 
+chmod +x uad_gui-macos
+```
+**Note**: In the next release, MacOS binary will also be archived in a tarball.
+
+ 
+### Where are the logfiles ?
+UAD write logs to the user’s cache directory ([see more](https://docs.rs/dirs/latest/dirs/fn.cache_dir.html))
+
+**Linux**: `$XDG_CACHE_HOME/uad` or `$HOME/.cache/uad` (e.g: `/home/alice/uad/`)
+
+**Windows**: `Win` + `R` => `%LOCALAPPDATA%\uad` (e.g: `C:\Users\alice\AppData\Local\uad`)
+
+**MacOS**: `$HOME/Library/Caches/uad` (e.g: `/Users/alice/Library/Caches/uad/`)
+
 
 ### How is it possible to delete a system package without root permission?
 
