@@ -26,7 +26,7 @@ UAD write logs to the user’s cache directory ([see more](https://docs.rs/dirs/
 
 **MacOS**: `$HOME/Library/Caches/uad` (e.g: `/Users/alice/Library/Caches/uad/`)
 
-
+**Note:** You can easily locate the logfiles from UAD by pressing the `Locate the logfiles` button in the `About` section.
 ### How is it possible to delete a system package without root permission?
 
 It's actually not possible.
