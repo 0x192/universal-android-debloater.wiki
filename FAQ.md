@@ -14,7 +14,7 @@ chmod +x uad_gui-macos
 ### How are the recommendations chosen?
 - `Recommended` -- Pointless or outright negative packages, and/or apps available through Google Play.
 - `Advanced` -- Breaks obscure or minor parts of functionality, or apps that aren't easily enabled/installed through Settings/Google Play. This category is also used for apps that are useful (default keyboard/gallery/launcher/music app.) but that can easily be replaced by a better alternative.
-- `Expert` -- Breaks widespread and/or important functionality, but nothing important to the basic operation of the operating system. Removing an `Expert` package *should not* bootloop the device but we can't guarantee it 100%.
+- `Expert` -- Breaks widespread and/or important functionality, but nothing important to the basic operation of the operating system. Removing an `Expert` package *should not* bootloop the device (unless mentioned in the description) but we can't guarantee it 100%.
 - `Unsafe` -- Can break vital parts of the operating system. Removing an `Unsafe` package have an extremely high risk of bootlooping your device.
 
 ### Where are the logfiles?
