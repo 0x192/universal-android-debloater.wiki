@@ -1,16 +1,3 @@
-### Why the hell can't I launch this app on MacOS?
-
-There is a bug in the Github Action I use ([upload-artifact](https://github.com/actions/upload-artifact/issues/38)) for automating the upload of all UAD releases that makes Linux and MacOS binaries to loose their executable permission. Putting them in a tarball (compressed `.tar.gz` archive) fix the issue and that's what I did for the Linux release.
-
-There is no problem for the windows and Linux release. You can just double-clicking on it.
-
-On MacOS you have to right click on the app and choose "Open" instead of double clicking on it. If this still doesn't work, open a terminal and add the executable permission like explained below.
-
-```bash
-chmod +x uad_gui-macos
-```
-**Note**: In the next release, MacOS binary will also be archived in a tarball.
-
 ### How are the recommendations chosen?
 - `Recommended` -- Pointless or outright negative packages, and/or apps available through Google Play.
 - `Advanced` -- Breaks obscure or minor parts of functionality, or apps that aren't easily enabled/installed through Settings/Google Play. This category is also used for apps that are useful (default keyboard/gallery/launcher/music app.) but that can easily be replaced by a better alternative.
