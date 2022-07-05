@@ -5,6 +5,7 @@ Please read the [FAQ](FAQ).
 Worth reading : 
 
 - [An Analysis of Pre-installed Android Software](https://haystack.mobi/papers/preinstalledAndroidSW_preprint.pdf)
+- [Android Mobile OS Snooping By Samsung, Xiaomi, Huawei and Realme Handsets](https://www.scss.tcd.ie/Doug.Leith/Android_privacy_report.pdf)
 
 ## How to contribute
 
