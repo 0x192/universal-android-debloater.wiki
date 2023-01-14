@@ -59,7 +59,7 @@ A package is defined like this:
 
 ## Build
 
-You need [Rust nightly](https://rust-lang.github.io/rustup/concepts/channels.html).
+You need to install the [Rust](https://www.rust-lang.org/tools/install) toolchain and the [mold linker](https://github.com/rui314/mold#install)
 
 ```bash
 cargo build --release
